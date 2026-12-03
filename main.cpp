@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void arithmetic_sum() {
-    int first = 3, diff = 4, count = 9;
-    int last = first + diff * (count - 1);
-    int total = (first + last) * count / 2;
-    (void)total;
-}
-
 void integer_sqrt() {
     int n = 50;
     int root = 0;
@@ -35,19 +28,14 @@ void divisor_count() {
 }
 
 extern "C" int cobalt_harbor();
-extern void sable_compass();
-extern void amber_marble();
-extern void calm_lantern();
-extern void calm_maple();
+extern "C" void placid_boulder();
+extern "C" void hidden_delta();
 
 int main() {
-    arithmetic_sum();
     integer_sqrt();
     digit_product();
     divisor_count();
-    sable_compass();
-    amber_marble();
-    calm_lantern();
-    calm_maple();
+    placid_boulder();
+    hidden_delta();
     return cobalt_harbor();
 }
